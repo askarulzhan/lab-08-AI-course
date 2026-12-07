@@ -75,4 +75,4 @@ loading.
 
 ## 4. AI-use declaration
 
-I used Claude (Anthropic) as an AI assistant. It helped me understand the assignment, and it helped with the code of the shoplearn package (training, checkpoint, CLI), the tests and the CI file. I wrote the Lab 07 functions in learners.py myself. I also ran and checked every command on my own computer, made the commits and the pull request, and after that wrote README.md and DESIGN.md.
+I used Claude (Anthropic). Claude explained the assignment and the parts of lab08_core.py that matter for resuming, and it wrote the code of shoplearn/training.py, shoplearn/checkpoint.py, shoplearn/cli.py and shoplearn/__main__.py, the tests in tests/, pytest.ini and the CI workflow. I did the rest myself: I ran every check and command on my own computer (the Lab 07 checks, Trainer against run_q_learning, 1234 + 1766 days against 3000 days, the error cases, 34 tests), I made the commits, the branch and the pull request, and I checked that CI passes. I also checked that every number in them comes from the output of python -m shoplearn on my computer.
